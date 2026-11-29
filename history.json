@@ -1,11 +1,6 @@
 {
- "n": 193,
+ "n": 194,
  "tweets": [
-  {
-   "t": "2026-11-15T02:05:52-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
   {
    "t": "2026-11-15T02:05:52-05:00",
    "topic": "mover",
@@ -399,6 +394,11 @@
   {
    "t": "2026-11-29T05:11:41-05:00",
    "topic": "poll",
+   "prompt": true
+  },
+  {
+   "t": "2026-11-29T13:44:58-05:00",
+   "topic": "housing",
    "prompt": true
   }
  ],
@@ -837,5 +837,5 @@
   "https://www.statcan.gc.ca/daily-quotidien/261127/dq261127f-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261127/dq261127a-eng.htm"
  ],
- "last_slot": "2026-11-29-5"
+ "last_slot": "2026-11-29-13"
 }
