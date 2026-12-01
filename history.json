@@ -3,11 +3,6 @@
  "tweets": [
   {
    "t": "2026-11-16T11:03:54-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-16T11:03:54-05:00",
    "topic": "rates",
    "prompt": true
   },
@@ -400,6 +395,11 @@
    "t": "2026-11-30T17:56:46-05:00",
    "topic": "markets",
    "prompt": true
+  },
+  {
+   "t": "2026-12-01T06:41:41-05:00",
+   "topic": "breaking",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -591,8 +591,8 @@
   "NZDUSD=X-2026-11-30-down"
  ],
  "alerts": {
-  "day": "2026-11-30",
-  "n": 6
+  "day": "2026-12-01",
+  "n": 1
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -841,7 +841,8 @@
   "https://www.statcan.gc.ca/daily-quotidien/261127/dq261127a-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130g-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130f-eng.htm",
-  "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130b-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130b-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130a-eng.htm"
  ],
  "last_slot": "2026-11-30-17"
 }
