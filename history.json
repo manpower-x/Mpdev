@@ -2,21 +2,6 @@
  "n": 200,
  "tweets": [
   {
-   "t": "2026-11-20T19:19:57-05:00",
-   "topic": "poll",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-21T02:26:13-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-21T02:26:13-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
    "t": "2026-11-21T02:26:13-05:00",
    "topic": "mover",
    "prompt": true
@@ -400,6 +385,21 @@
    "t": "2026-12-06T05:57:32-05:00",
    "topic": "tip",
    "prompt": true
+  },
+  {
+   "t": "2026-12-06T14:11:53-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-06T14:11:53-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-06T14:11:53-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -607,11 +607,14 @@
   "ETH-USD-2026-12-05-down",
   "SOL-USD-2026-12-05-down",
   "SOL-USD-2026-12-05-up",
-  "SOL-USD-2026-12-06-up"
+  "SOL-USD-2026-12-06-up",
+  "ETH-USD-2026-12-06-up",
+  "BTC-USD-2026-12-06-up",
+  "XRP-USD-2026-12-06-up"
  ],
  "alerts": {
   "day": "2026-12-06",
-  "n": 1
+  "n": 4
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
