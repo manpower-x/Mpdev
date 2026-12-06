@@ -1,16 +1,6 @@
 {
- "n": 198,
+ "n": 199,
  "tweets": [
-  {
-   "t": "2026-11-20T19:19:57-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-20T19:19:57-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
   {
    "t": "2026-11-20T19:19:57-05:00",
    "topic": "mover",
@@ -400,6 +390,16 @@
    "t": "2026-12-05T08:51:36-05:00",
    "topic": "mover",
    "prompt": true
+  },
+  {
+   "t": "2026-12-05T21:43:56-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-05T21:43:56-05:00",
+   "topic": "crypto",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -605,11 +605,12 @@
   "AUDUSD=X-2026-12-04-down",
   "BTC-USD-2026-12-05-down",
   "ETH-USD-2026-12-05-down",
-  "SOL-USD-2026-12-05-down"
+  "SOL-USD-2026-12-05-down",
+  "SOL-USD-2026-12-05-up"
  ],
  "alerts": {
   "day": "2026-12-05",
-  "n": 3
+  "n": 4
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -870,5 +871,5 @@
   "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204a-eng.htm"
  ],
- "last_slot": "2026-12-04-23"
+ "last_slot": "2026-12-05-21"
 }
