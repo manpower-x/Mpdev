@@ -2,36 +2,6 @@
  "n": 202,
  "tweets": [
   {
-   "t": "2026-11-24T21:35:38-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-24T21:35:38-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-24T21:35:38-05:00",
-   "topic": "forex",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-25T06:41:11-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-25T06:41:11-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-25T15:41:29-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
    "t": "2026-11-25T15:41:29-05:00",
    "topic": "breaking",
    "prompt": true
@@ -400,6 +370,36 @@
    "t": "2026-12-09T00:32:56-05:00",
    "topic": "breaking",
    "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-09T14:20:48-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -616,11 +616,14 @@
   "ETH-USD-2026-12-07-up",
   "SOL-USD-2026-12-08-down",
   "MSFT-2026-12-08-up",
-  "NZDUSD=X-2026-12-08-up"
+  "NZDUSD=X-2026-12-08-up",
+  "COIN-2026-12-09-up",
+  "MSTR-2026-12-09-up",
+  "MSFT-2026-12-09-down"
  ],
  "alerts": {
   "day": "2026-12-09",
-  "n": 1
+  "n": 7
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -884,7 +887,10 @@
   "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208e-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208a-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208d-eng.htm",
-  "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208b-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208b-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209e-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209b-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209a-eng.htm"
  ],
  "last_slot": "2026-12-08-15"
 }
