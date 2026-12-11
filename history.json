@@ -2,31 +2,6 @@
  "n": 203,
  "tweets": [
   {
-   "t": "2026-11-26T07:51:05-05:00",
-   "topic": "tip",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-26T16:59:18-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-26T16:59:18-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-26T16:59:18-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-11-26T23:06:56-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
    "t": "2026-11-26T23:06:56-05:00",
    "topic": "tip",
    "prompt": true
@@ -400,6 +375,31 @@
    "t": "2026-12-10T20:56:09-05:00",
    "topic": "mover",
    "prompt": true
+  },
+  {
+   "t": "2026-12-11T12:58:43-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-11T12:58:43-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-11T12:58:43-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-11T12:58:43-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-11T12:58:43-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -622,10 +622,13 @@
   "MSFT-2026-12-09-down",
   "AUDUSD=X-2026-12-10-down",
   "NZDUSD=X-2026-12-10-down",
-  "USDCHF=X-2026-12-10-up"
+  "USDCHF=X-2026-12-10-up",
+  "SHOP.TO-2026-12-11-up",
+  "META-2026-12-11-up",
+  "MSTR-2026-12-11-down"
  ],
  "alerts": {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "n": 5
  },
  "seen": [
@@ -895,7 +898,9 @@
   "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209b-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209a-eng.htm",
   "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-  "https://www.statcan.gc.ca/daily-quotidien/261210/dq261210a-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261210/dq261210a-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261211/dq261211f-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261211/dq261211a-eng.htm"
  ],
  "last_slot": "2026-12-10-3"
 }
