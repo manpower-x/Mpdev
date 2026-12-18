@@ -2,21 +2,6 @@
  "n": 209,
  "tweets": [
   {
-   "t": "2026-12-04T11:26:54-05:00",
-   "topic": "rates",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-04T18:29:15-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-04T18:29:15-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
    "t": "2026-12-04T18:29:15-05:00",
    "topic": "mover",
    "prompt": true
@@ -400,6 +385,21 @@
    "t": "2026-12-17T17:34:02-05:00",
    "topic": "markets",
    "prompt": true
+  },
+  {
+   "t": "2026-12-17T20:42:57-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-17T20:42:57-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-17T20:42:57-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -642,11 +642,14 @@
   "AMD-2026-12-17-up",
   "MSTR-2026-12-17-up",
   "SOL-USD-2026-12-17-up",
-  "XRP-USD-2026-12-17-up"
+  "XRP-USD-2026-12-17-up",
+  "AUDUSD=X-2026-12-17-up",
+  "USDCHF=X-2026-12-17-down",
+  "NZDUSD=X-2026-12-17-up"
  ],
  "alerts": {
   "day": "2026-12-17",
-  "n": 13
+  "n": 16
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
