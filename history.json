@@ -1,26 +1,6 @@
 {
- "n": 212,
+ "n": 213,
  "tweets": [
-  {
-   "t": "2026-12-07T04:55:57-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-07T04:55:57-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-07T18:45:27-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-08T03:39:18-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
   {
    "t": "2026-12-08T03:39:18-05:00",
    "topic": "stocks",
@@ -400,6 +380,26 @@
    "t": "2026-12-18T20:37:01-05:00",
    "topic": "mover",
    "prompt": true
+  },
+  {
+   "t": "2026-12-19T01:56:38-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-19T01:56:38-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-19T01:56:38-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-19T01:56:38-05:00",
+   "topic": "tip",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -652,11 +652,14 @@
   "SOL-USD-2026-12-18-down",
   "PLTR-2026-12-18-up",
   "ETH-USD-2026-12-18-up",
-  "SOL-USD-2026-12-18-up"
+  "SOL-USD-2026-12-18-up",
+  "ETH-USD-2026-12-19-up",
+  "SOL-USD-2026-12-19-up",
+  "BTC-USD-2026-12-19-up"
  ],
  "alerts": {
-  "day": "2026-12-18",
-  "n": 10
+  "day": "2026-12-19",
+  "n": 3
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -944,5 +947,5 @@
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218d-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218c-eng.htm"
  ],
- "last_slot": "2026-12-18-17"
+ "last_slot": "2026-12-19-1"
 }
