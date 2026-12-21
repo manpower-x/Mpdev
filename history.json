@@ -2,21 +2,6 @@
  "n": 219,
  "tweets": [
   {
-   "t": "2026-12-09T00:32:56-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-09T14:20:48-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-09T14:20:48-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
    "t": "2026-12-09T14:20:48-05:00",
    "topic": "breaking",
    "prompt": true
@@ -400,6 +385,21 @@
    "t": "2026-12-20T17:15:54-05:00",
    "topic": "poll",
    "prompt": true
+  },
+  {
+   "t": "2026-12-21T12:08:34-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-21T12:08:34-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-21T12:08:34-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -656,11 +656,12 @@
   "ETH-USD-2026-12-19-up",
   "SOL-USD-2026-12-19-up",
   "BTC-USD-2026-12-19-up",
-  "XRP-USD-2026-12-19-up"
+  "XRP-USD-2026-12-19-up",
+  "COIN-2026-12-21-up"
  ],
  "alerts": {
-  "day": "2026-12-19",
-  "n": 4
+  "day": "2026-12-21",
+  "n": 3
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -946,7 +947,9 @@
   "https://www.statcan.gc.ca/daily-quotidien/261217/dq261217a-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218g-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218d-eng.htm",
-  "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218c-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218c-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221f-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221c-eng.htm"
  ],
  "last_slot": "2026-12-20-17"
 }
