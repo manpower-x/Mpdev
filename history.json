@@ -1,26 +1,6 @@
 {
- "n": 220,
+ "n": 221,
  "tweets": [
-  {
-   "t": "2026-12-09T14:20:48-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-09T14:20:48-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-10T03:23:14-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-10T03:23:14-05:00",
-   "topic": "tip",
-   "prompt": true
-  },
   {
    "t": "2026-12-10T20:56:09-05:00",
    "topic": "breaking",
@@ -400,6 +380,26 @@
    "t": "2026-12-21T23:22:27-05:00",
    "topic": "housing",
    "prompt": true
+  },
+  {
+   "t": "2026-12-22T13:24:25-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-22T13:24:25-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-22T13:24:25-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-22T13:24:25-05:00",
+   "topic": "hot",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -658,11 +658,13 @@
   "BTC-USD-2026-12-19-up",
   "XRP-USD-2026-12-19-up",
   "COIN-2026-12-21-up",
-  "AUDUSD=X-2026-12-21-up"
+  "AUDUSD=X-2026-12-21-up",
+  "AMD-2026-12-22-down",
+  "NVDA-2026-12-22-down"
  ],
  "alerts": {
-  "day": "2026-12-21",
-  "n": 4
+  "day": "2026-12-22",
+  "n": 3
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -950,7 +952,8 @@
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218d-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218c-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221f-eng.htm",
-  "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221c-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221c-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261222/dq261222d-eng.htm"
  ],
- "last_slot": "2026-12-21-23"
+ "last_slot": "2026-12-22-13"
 }
