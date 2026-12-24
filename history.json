@@ -1,31 +1,6 @@
 {
- "n": 224,
+ "n": 225,
  "tweets": [
-  {
-   "t": "2026-12-14T18:19:07-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-14T18:19:07-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-14T18:19:07-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-14T18:19:07-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-15T11:52:35-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
   {
    "t": "2026-12-15T11:52:35-05:00",
    "topic": "mover",
@@ -400,6 +375,31 @@
    "t": "2026-12-23T21:45:14-05:00",
    "topic": "banks",
    "prompt": true
+  },
+  {
+   "t": "2026-12-24T11:48:19-05:00",
+   "topic": "breaking",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-24T11:48:19-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-24T11:48:19-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-24T11:48:19-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-24T11:48:19-05:00",
+   "topic": "crypto",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -662,11 +662,14 @@
   "AMD-2026-12-22-down",
   "NVDA-2026-12-22-down",
   "BTC-USD-2026-12-22-up",
-  "AMD-2026-12-23-down"
+  "AMD-2026-12-23-down",
+  "MSTR-2026-12-24-up",
+  "XRP-USD-2026-12-24-up",
+  "BTC-USD-2026-12-24-up"
  ],
  "alerts": {
-  "day": "2026-12-23",
-  "n": 5
+  "day": "2026-12-24",
+  "n": 4
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -959,7 +962,8 @@
   "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223c-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223b-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223f-eng.htm",
-  "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
+  "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm",
+  "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224d-eng.htm"
  ],
- "last_slot": "2026-12-23-21"
+ "last_slot": "2026-12-24-11"
 }
