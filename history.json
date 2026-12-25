@@ -1,11 +1,6 @@
 {
- "n": 225,
+ "n": 226,
  "tweets": [
-  {
-   "t": "2026-12-15T11:52:35-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
   {
    "t": "2026-12-15T11:52:35-05:00",
    "topic": "mover",
@@ -399,6 +394,11 @@
   {
    "t": "2026-12-24T11:48:19-05:00",
    "topic": "crypto",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-25T03:53:13-05:00",
+   "topic": "forex",
    "prompt": true
   }
  ],
@@ -965,5 +965,5 @@
   "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224d-eng.htm"
  ],
- "last_slot": "2026-12-24-11"
+ "last_slot": "2026-12-25-3"
 }
