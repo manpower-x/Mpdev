@@ -2,16 +2,6 @@
  "n": 237,
  "tweets": [
   {
-   "t": "2026-12-17T01:41:46-05:00",
-   "topic": "housing",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-17T08:50:37-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
-  {
    "t": "2026-12-17T13:42:33-05:00",
    "topic": "breaking",
    "prompt": true
@@ -400,6 +390,16 @@
    "t": "2026-12-30T17:56:17-05:00",
    "topic": "banks",
    "prompt": true
+  },
+  {
+   "t": "2026-12-30T22:37:16-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-30T22:37:16-05:00",
+   "topic": "mover",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -669,11 +669,13 @@
   "XRP-USD-2026-12-28-down",
   "MSTR-2026-12-28-down",
   "COIN-2026-12-28-down",
-  "EURUSD=X-2026-12-29-down"
+  "EURUSD=X-2026-12-29-down",
+  "ETH-USD-2026-12-30-up",
+  "BTC-USD-2026-12-30-up"
  ],
  "alerts": {
-  "day": "2026-12-29",
-  "n": 1
+  "day": "2026-12-30",
+  "n": 2
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
