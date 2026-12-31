@@ -1,26 +1,6 @@
 {
- "n": 237,
+ "n": 238,
  "tweets": [
-  {
-   "t": "2026-12-17T13:42:33-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-17T13:42:33-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-17T13:42:33-05:00",
-   "topic": "breaking",
-   "prompt": true
-  },
-  {
-   "t": "2026-12-17T13:42:33-05:00",
-   "topic": "mover",
-   "prompt": true
-  },
   {
    "t": "2026-12-17T13:42:33-05:00",
    "topic": "mover",
@@ -400,6 +380,26 @@
    "t": "2026-12-30T22:37:16-05:00",
    "topic": "mover",
    "prompt": true
+  },
+  {
+   "t": "2026-12-31T13:58:22-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-31T13:58:22-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-31T13:58:22-05:00",
+   "topic": "mover",
+   "prompt": true
+  },
+  {
+   "t": "2026-12-31T13:58:22-05:00",
+   "topic": "crypto",
+   "prompt": true
   }
  ],
  "whales_seen": [
@@ -671,11 +671,14 @@
   "COIN-2026-12-28-down",
   "EURUSD=X-2026-12-29-down",
   "ETH-USD-2026-12-30-up",
-  "BTC-USD-2026-12-30-up"
+  "BTC-USD-2026-12-30-up",
+  "EURUSD=X-2026-12-31-down",
+  "NZDUSD=X-2026-12-31-down",
+  "USDCHF=X-2026-12-31-up"
  ],
  "alerts": {
-  "day": "2026-12-30",
-  "n": 2
+  "day": "2026-12-31",
+  "n": 3
  },
  "seen": [
   "https://www.statcan.gc.ca/daily-quotidien/260924/dq260924b-eng.htm",
@@ -971,5 +974,5 @@
   "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm",
   "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224d-eng.htm"
  ],
- "last_slot": "2026-12-30-17"
+ "last_slot": "2026-12-31-13"
 }
